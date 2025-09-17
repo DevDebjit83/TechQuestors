@@ -1,6 +1,8 @@
-# Smart Community Health Monitoring App
+# TechQuestors - Smart Community Health Monitoring App
 
 A comprehensive React Native mobile application for health monitoring and early warning systems in rural Northeast India.
+
+> **Project by Team TechQuestors** - Building technology solutions for healthcare challenges in Northeast India.
 
 ## Features
 
@@ -144,4 +146,4 @@ For support and questions, please contact:
 
 ---
 
-**Built for the communities of Northeast India with ❤️**
+**Built for the communities of Northeast India with ❤️ by Team TechQuestors**
